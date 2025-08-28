@@ -1,0 +1,19 @@
+node_modules/
+dist/
+build/
+.next/
+.cache/
+coverage/
+*.log
+.env
+.env.*
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
+# SSH / keys
+.ssh/
+*.pem
+*.key
+id_rsa
+id_ed25519
